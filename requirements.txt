@@ -1,0 +1,12 @@
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+xformers
+trl
+peft
+accelerate
+bitsandbytes
+torch
+transformers
+datasets
+jieba
+chardet
+scipy
